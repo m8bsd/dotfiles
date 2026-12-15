@@ -13,4 +13,4 @@ In addition to these major parts of my working environment, I lean on a number o
 
 1. Tools: SSH, Git, Mutt, Posting, ranger
 2. Languages: Zsh, Python, C++, C
-3. MQ & DB: Redis, RabbitMQ, MySQL, SQLite
+3. MQ & DB: Redis, RabbitMQ, MySQL/SQLite
